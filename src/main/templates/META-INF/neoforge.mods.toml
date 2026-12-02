@@ -1,17 +1,17 @@
-# 旧版虚空元件（Void Cell）— neoforge.mods.toml 模板
+# 旧版虚空元件（Legacy Void Cell）— neoforge.mods.toml 模板
 # 该文件由 build.gradle 的 generateModMetadata 任务做变量替换后打进 jar。
 
 modLoader = "javafml"
 loaderVersion = "${loader_version_range}"
 license = "${mod_license}"
-issueTrackerURL = "https://github.com/jiahuli/void_cell/issues"
+issueTrackerURL = "https://github.com/jiahuli/legacy_void_cell/issues"
 
 [[mods]]
 modId = "${mod_id}"
 version = "${mod_version}"
 displayName = "旧版虚空元件"
 authors = "jiahuli"
-logoFile = "void_cell.png"
+logoFile = "legacy_void_cell.png"
 description = '''
 把 ExtendedAE「ME 虚空元件」的 FE -> 奇点进度换算倍率回调到削弱前的水平。
 

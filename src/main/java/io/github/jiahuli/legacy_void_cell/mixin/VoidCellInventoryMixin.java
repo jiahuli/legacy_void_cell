@@ -1,4 +1,4 @@
-package io.github.jiahuli.void_cell.mixin;
+package io.github.jiahuli.legacy_void_cell.mixin;
 
 import appeng.api.stacks.AEKey;
 import com.glodblock.github.extendedae.common.inventory.VoidCellInventory;

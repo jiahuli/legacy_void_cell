@@ -1,7 +1,7 @@
 {
   "required": true,
   "minVersion": "0.8",
-  "package": "io.github.jiahuli.void_cell.mixin",
+  "package": "io.github.jiahuli.legacy_void_cell.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
     "VoidCellInventoryMixin"
