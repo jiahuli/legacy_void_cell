@@ -1,0 +1,16 @@
+# 统一换行符，避免 Windows 检出后整树 diff
+* text=auto eol=lf
+
+# 二进制
+*.jar binary
+*.png binary
+*.ogg binary
+
+# 脚本按平台固定
+gradlew    text eol=lf
+*.sh       text eol=lf
+*.bat      text eol=crlf
+
+# 生成物固定 LF
+src/generated/**/.cache/* text eol=lf
+src/generated/**/*.json text eol=lf

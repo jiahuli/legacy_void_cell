@@ -1,0 +1,32 @@
+# ---- Gradle / 构建产物 ----
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/**/build/
+
+# ---- IDE（含本机绝对路径、运行历史，不入库）----
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+!**/src/**/out/
+.run/
+
+# ---- 开发运行目录（含下载的前置模组、日志、存档）----
+run/
+
+# ---- 第三方二进制：仅作编译期依赖，不分发 ----
+libs/*.jar
+
+# ---- 图标原始素材（含生成工具水印，不入库）----
+art/
+
+# ---- 本地发布仓库 ----
+repo/
+
+# ---- 其它 ----
+*.log
+.DS_Store
+Thumbs.db
+**/src/generated/**/.cache/

@@ -1,0 +1,62 @@
+# 旧版虚空元件（Void Cell）— neoforge.mods.toml 模板
+# 该文件由 build.gradle 的 generateModMetadata 任务做变量替换后打进 jar。
+
+modLoader = "javafml"
+loaderVersion = "${loader_version_range}"
+license = "${mod_license}"
+issueTrackerURL = "https://github.com/jiahuli/voidcell/issues"
+
+[[mods]]
+modId = "${mod_id}"
+version = "${mod_version}"
+displayName = "旧版虚空元件"
+authors = "jiahuli"
+logoFile = "voidcell.png"
+description = '''
+把 ExtendedAE「ME 虚空元件」的 FE -> 奇点进度换算倍率回调到削弱前的水平。
+
+ExtendedAE 从 1.21-2.2.43 起，把 VoidCellInventory#insert 中的除数
+从 AEKey#getAmountPerUnit() 换成了 AEKey#getAmountPerOperation()，
+导致 AppFlux 的 FE 键换算被放大 16384 倍：
+
+  旧（本 mod 还原）：1 FE = 1 点进度，256,000 FE = 1 个奇点
+  新（削弱后）    ：16,384 FE = 1 点进度，4,194,304,000 FE = 1 个奇点
+
+本 mod 只做一件事：用 Mixin 把该方法在 insert 中的两处调用重定向回 getAmountPerUnit()，
+不新增物品、方块或配置，对物品与化学品路径的换算同样保持原有行为。
+
+需要 ExtendedAE 1.21-2.2.43 及以上（已削弱的版本）。装在 2.2.42 等未削弱版本上不会报错，
+但也没有任何效果。
+
+本项目与 ExtendedAE、Applied Energistics 2 的开发者无隶属关系，未包含也未再分发
+上述模组的任何代码或二进制文件，仅在运行时通过 Mixin 修改其行为。
+ExtendedAE 与 AE2 均以 LGPL-3.0 授权，源码见各自 GitHub 仓库。
+'''
+
+[[mixins]]
+config = "${mod_id}.mixins.json"
+
+[[dependencies.${mod_id}]]
+modId = "neoforge"
+type = "required"
+versionRange = "[${neo_version},)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.${mod_id}]]
+modId = "minecraft"
+type = "required"
+versionRange = "${minecraft_version_range}"
+ordering = "NONE"
+side = "BOTH"
+
+# ExtendedAE 是本 mod 的补丁目标，缺了会直接崩，因此声明为必需依赖。
+# 这里只要求"存在"、不锁版本：版本范围写死容易因 EAE 的版本号格式
+# （1.21-2.2.44-neoforge）解析差异导致整个 mod 被拒载，
+# 版本是否合适由 README 说明。
+[[dependencies.${mod_id}]]
+modId = "extendedae"
+type = "required"
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"
