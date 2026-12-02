@@ -4,14 +4,14 @@
 modLoader = "javafml"
 loaderVersion = "${loader_version_range}"
 license = "${mod_license}"
-issueTrackerURL = "https://github.com/jiahuli/voidcell/issues"
+issueTrackerURL = "https://github.com/jiahuli/void_cell/issues"
 
 [[mods]]
 modId = "${mod_id}"
 version = "${mod_version}"
 displayName = "旧版虚空元件"
 authors = "jiahuli"
-logoFile = "voidcell.png"
+logoFile = "void_cell.png"
 description = '''
 把 ExtendedAE「ME 虚空元件」的 FE -> 奇点进度换算倍率回调到削弱前的水平。
 

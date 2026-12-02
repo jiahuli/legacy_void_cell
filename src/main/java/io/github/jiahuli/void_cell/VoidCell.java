@@ -1,4 +1,4 @@
-package io.github.jiahuli.voidcell;
+package io.github.jiahuli.void_cell;
 
 import com.mojang.logging.LogUtils;
 import net.neoforged.fml.common.Mod;
@@ -17,13 +17,13 @@ import org.slf4j.Logger;
  * {@code VoidCellInventory#insert} 中的两处调用重定向回 {@code getAmountPerUnit()}，
  * 从而逐字还原削弱前的行为。</p>
  *
- * <p>补丁实现见 {@link io.github.jiahuli.voidcell.mixin.VoidCellInventoryMixin}。</p>
+ * <p>补丁实现见 {@link io.github.jiahuli.void_cell.mixin.VoidCellInventoryMixin}。</p>
  */
 @Mod(VoidCell.MODID)
 public class VoidCell {
 
     /** 必须与 gradle.properties 中的 mod_id 及 neoforge.mods.toml 中的 modId 保持一致。 */
-    public static final String MODID = "voidcell";
+    public static final String MODID = "void_cell";
 
     public static final Logger LOGGER = LogUtils.getLogger();
 

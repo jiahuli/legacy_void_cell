@@ -42,7 +42,7 @@ public class VoidCellInventoryMixin {
 
 ## 安装
 
-把 `voidcell-1.0.0.jar` 放进 `mods/`，与 ExtendedAE 一起加载即可。
+把 `void_cell-1.0.0.jar` 放进 `mods/`，与 ExtendedAE 一起加载即可。
 
 ## 行为说明
 
@@ -65,19 +65,19 @@ public class VoidCellInventoryMixin {
 ./gradlew build      # Windows: gradlew.bat build
 ```
 
-产物在 `build/libs/voidcell-1.0.0.jar`。
+产物在 `build/libs/void_cell-1.0.0.jar`。
 
 在 IDE 里调试：用 Gradle 任务 `runClient`，前置模组放进 `run/mods/`。
 
 ## 项目结构
 
 ```
-src/main/java/io/github/jiahuli/voidcell/
+src/main/java/io/github/jiahuli/void_cell/
 ├── VoidCell.java                          主类，仅打印一行日志
 └── mixin/VoidCellInventoryMixin.java      补丁本体（两个 @Redirect）
 src/main/resources/
-├── voidcell.mixins.json                   Mixin 配置
-└── voidcell.png                           模组图标
+├── void_cell.mixins.json                   Mixin 配置
+└── void_cell.png                           模组图标
 src/main/templates/META-INF/neoforge.mods.toml   元数据模板（构建时变量替换）
 ```
 
