@@ -13,6 +13,12 @@ displayName = "旧版虚空元件"
 authors = "jiahuli"
 logoFile = "legacy_void_cell.png"
 description = '''
+【使用前必读】
+本 mod 的代码与图标均由 AI 生成，未经独立审计，不保证绝对正确或安全。
+使用前请务必备份存档（复制 .minecraft/saves 目录），再安装本 mod。
+本 mod 通过 Mixin 在运行时修改 ExtendedAE 的字节码，属侵入式改动，
+存在与其它模组冲突、注入失败崩溃、进而损坏存档的可能。风险自负。
+
 把 ExtendedAE「ME 虚空元件」的 FE -> 奇点进度换算倍率回调到削弱前的水平。
 
 ExtendedAE 从 1.21-2.2.43 起，把 VoidCellInventory#insert 中的除数
